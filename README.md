@@ -3,6 +3,8 @@
 ### Backend-Focused Full-Stack Developer
 **Python · Django · Django REST Framework · FastAPI · Next.js · React · TypeScript**
 
+[Portfolio website](https://amirpvry.github.io/)
+
 I design and build web applications end to end, with my strongest focus on **backend engineering**: API design, data modeling, authentication, asynchronous workflows, database reliability, and maintainable service architecture. I also develop modern frontend experiences with **Next.js, React, and TypeScript**, connecting user interfaces to production-oriented backend APIs.
 
 I enjoy solving engineering problems across the stack—from database queries and background workers to server-rendered pages, API integration, and deployment workflows.
