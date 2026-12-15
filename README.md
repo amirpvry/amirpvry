@@ -14,7 +14,7 @@ I'm a Python Backend Engineer focused on Django REST APIs, PostgreSQL, and backg
 
 ## Experience
 
-- **Hami System** · Backend Engineer · Jun 2026 – Present · On-site
+- **Hami System** ·Senior Backend Engineer · Jun 2026 – Present · On-site
 - **Techno Sharif** · Senior Backend Engineer · Jan 2024 – Present · Remote
 - **Freelance & Independent Projects** · Python / Django Developer · Jan 2023 – Present
 - **Salamatsazan** · Production Data · Jan 2022 – Jan 2024 · On-site
@@ -53,6 +53,3 @@ I'm a Python Backend Engineer focused on Django REST APIs, PostgreSQL, and backg
 
 - **Iran University of Science and Technology (IUST)** · B.Sc. in Mechanical Engineering
 
-## Top Languages
-
-![Amirmahdi's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirpvry&theme=buefy&layout=compact)
