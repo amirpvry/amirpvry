@@ -1,52 +1,58 @@
 # Amirmahdi Alipour
 
-### Backend-Focused Full-Stack Developer
-**Python · Django · Django REST Framework · FastAPI · Next.js · React · TypeScript**
+## Summary
 
-[Portfolio website](https://amirpvry.github.io/)
+I'm a Python Backend Engineer focused on Django REST APIs, PostgreSQL, and background processing with Celery and Redis. I've built document workflows that integrate OCR and AI, grading services that validate model output against instructor-defined rubrics, and order APIs that prevent overselling under concurrent requests. I also co-built Backend, In Motion, a visual guide to backend engineering and system design.
 
-I design and build web applications end to end, with my strongest focus on **backend engineering**: API design, data modeling, authentication, asynchronous workflows, database reliability, and maintainable service architecture. I also develop modern frontend experiences with **Next.js, React, and TypeScript**, connecting user interfaces to production-oriented backend APIs.
+## Socials
 
-I enjoy solving engineering problems across the stack—from database queries and background workers to server-rendered pages, API integration, and deployment workflows.
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge)](https://amirpvry.github.io/)
+[![Résumé](https://img.shields.io/badge/Résumé-444444?style=for-the-badge)](https://amirpvry.github.io/resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-python/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirpvry)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amirmahdi.alipooor@gmail.com)
 
-## What I work with
+## Experience
 
-| Area | Technologies and practices |
-| --- | --- |
-| **Backend (primary focus)** | **Python, Django, Django REST Framework, FastAPI**, REST APIs, JWT, authorization, ORM, API documentation |
-| **Data & asynchronous systems** | **PostgreSQL, Redis, Celery**, SQL, transactions, caching, background jobs, idempotency |
-| **Full-stack / frontend** | **Next.js, React, TypeScript**, JavaScript, HTML/CSS, server rendering, SEO, API integration |
-| **Infrastructure & quality** | **Docker, Docker Compose, GitHub Actions, CI/CD**, Linux, Git, Pytest, Ruff |
-| **AI integrations** | LLM-assisted workflows, structured model outputs, AST-based code analysis, asynchronous processing |
+- **Hami System** · Backend Engineer · Jun 2026 – Present · On-site
+- **Techno Sharif** · Senior Backend Engineer · Jan 2024 – Present · Remote
+- **Freelance & Independent Projects** · Python / Django Developer · Jan 2023 – Present
+- **Salamatsazan** · Production Data · Jan 2022 – Jan 2024 · On-site
 
-## Selected engineering work
+## Tech Stack
 
-### Full-stack commerce storefront — Desan
-**Django / DRF · Next.js 16 · React 19 · TypeScript · PostgreSQL-ready backend**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-40801E?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-Developed a full-stack storefront with a versioned Django REST catalogue API and a Next.js App Router frontend. Backend work includes product/category/content models, publication controls, staff-only mutations, pagination, JWT-enabled authentication, caching with optional Redis, and API schema documentation. Frontend work includes server-rendered product pages, metadata and sitemap generation, responsive product browsing, and an interactive Three.js product rack with a fallback experience.
+## Projects
 
-*Private repository — described here as an engineering case study; source code is not publicly linked.*
+- **Backend, In Motion** — Co-built an interactive system design guide with 54 backend lessons across 10 chapters. Animated diagrams let readers trace requests, simulate failures, and compare monolith and microservices trade-offs. [Live guide](https://backend-in-motion.vercel.app/) · [Source code](https://github.com/amirpvry/backend-in-motion)
+- **AI-Assisted Grading Workflow** — Built asynchronous submission intake, rubric-based evaluation with LangGraph, and result callbacks. The backend validates criterion scores, recalculates totals, and lets the team retry failed jobs without rerunning the whole batch. [Workflow walkthrough](https://www.linkedin.com/feed/update/urn:li:activity:7538148021193297920/)
+- **AI Grading Backend Demo** — Built a separate Django/DRF demo that analyzes Python submissions without executing them. It uses idempotency, a PostgreSQL transactional outbox, and Celery worker recovery. Verified with 31 PostgreSQL-backed tests. [Code and documentation](https://github.com/amirpvry/ai-grading-portfolio)
+- **Document Processing Backend** — Built APIs for document management and background OCR and AI processing, using Django REST Framework, PostgreSQL, Celery, Redis, and S3-compatible storage.
+- **Order Management** — Implemented inventory reservation with PostgreSQL row locks, saved item prices at purchase time, and dispatched retryable webhooks only after orders committed.
 
-### [AI Grading Portfolio](https://github.com/amirpvry/ai-grading-portfolio)
-**Django / DRF · PostgreSQL · Redis · Celery · Docker · Pytest**
+## Technical Writing
 
-An independent backend demonstration for asynchronous Python code grading, with JWT authorization, user-scoped APIs, rubric snapshots, transactional outbox dispatch, idempotency, and lease-fenced worker recovery. Scoring is deterministic and **AST-only**: submitted code is never executed, and structural scores do not establish functional correctness.
+- **Is the monolith still alive?** — When independent services are worth the operational cost, and when a monolith is the simpler choice. [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7536334488461676544/)
 
-[Architecture](https://github.com/amirpvry/ai-grading-portfolio/blob/main/docs/ARCHITECTURE.md) · [Security model](https://github.com/amirpvry/ai-grading-portfolio/blob/main/docs/SECURITY.md) · [CI](https://github.com/amirpvry/ai-grading-portfolio/actions)
+## Education
 
-### [Order Management System](https://github.com/amirpvry/order-management-system)
-A separate public repository exploring backend application development and order-management workflows.
+- **Iran University of Science and Technology (IUST)** · B.Sc. in Mechanical Engineering
 
-## Engineering interests
+## Top Languages
 
-- **Backend architecture:** clear service boundaries, robust APIs, concurrency, and failure handling
-- **Full-stack delivery:** bridging Django/FastAPI services with Next.js and React interfaces
-- **Reliability:** tests, observability, CI/CD, caching, and asynchronous job processing
-- **AI-enabled software:** integrating model-driven features with deterministic application logic
-
-## Find my work
-
-[All repositories](https://github.com/amirpvry?tab=repositories) · [Backend grading project](https://github.com/amirpvry/ai-grading-portfolio) · [Order management](https://github.com/amirpvry/order-management-system)
-
-> My public repositories represent selected work. Other projects and client work may be private.
+![Amirmahdi's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirpvry&theme=buefy&layout=compact)
